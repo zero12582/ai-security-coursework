@@ -1,0 +1,14 @@
+# 人工智能基础课程实验统一依赖（CPU 版 PyTorch）
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+numpy==1.26.4
+pandas>=1.5
+matplotlib>=3.6
+scikit-learn==1.6.1
+scipy==1.15.1
+Pillow>=9.0
+gymnasium>=0.29
+tensorboard>=2.14
+transformers>=4.40
+
+--extra-index-url https://download.pytorch.org/whl/cpu

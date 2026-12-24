@@ -1,0 +1,7 @@
+# 激活函数对比可视化基准 —— 最小依赖
+numpy==1.26.4  # 与准备和验证环境一致
+pandas>=1.5
+matplotlib>=3.6
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu

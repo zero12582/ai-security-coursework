@@ -1,0 +1,26 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# 实验产物与权重（不纳入仓库）
+*.pth
+*.pt
+*.b64
+results/
+runs/
+logs/
+*.log
+
+# 平台数据包与临时备份
+pkg.zip
+*.npz
+student_backup.py
+_retrain.py
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

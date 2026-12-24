@@ -1,0 +1,453 @@
+{
+  "basic": [
+    {
+      "id": "B01",
+      "title": "前馈神经网络实现",
+      "kind": "model",
+      "score": 100,
+      "slug": "B01-feedforward-nn",
+      "student_lines": 264,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础01 前馈神经网络实现（FeedForwardNN, Iris 三分类） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B02",
+      "title": "激活函数对比可视化",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "B02-activation-functions",
+      "student_lines": 238,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础02 激活函数对比可视化（手写 Sigmoid/Tanh/ReLU/LeakyReLU） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B03",
+      "title": "LeNet 手写数字识别",
+      "kind": "model",
+      "score": 100,
+      "slug": "B03-lenet-mnist",
+      "student_lines": 268,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础03 LeNet 手写数字识别（MNIST 10 分类） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B04",
+      "title": "预训练目标检测模型推理",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "B04-pretrained-detector",
+      "student_lines": 367,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础04 预训练目标检测模型推理（COCO Faster R-CNN，无训练） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B05",
+      "title": "基础 RNN 实现",
+      "kind": "model",
+      "score": 100,
+      "slug": "B05-basic-rnn",
+      "student_lines": 260,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础05 基础 RNN 实现（序列模式 [7,5] 二分类） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B06",
+      "title": "LSTM 文本生成",
+      "kind": "model",
+      "score": 100,
+      "slug": "B06-lstm-text-generation",
+      "student_lines": 334,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础06 LSTM 文本生成（字符级 Tiny Shakespeare） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B07",
+      "title": "DCGAN 图像生成",
+      "kind": "model",
+      "score": 100,
+      "slug": "B07-dcgan",
+      "student_lines": 280,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础07 DCGAN 图像生成（MNIST 风格 28x28） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B08",
+      "title": "GAN 训练稳定性对比",
+      "kind": "model",
+      "score": 100,
+      "slug": "B08-gan-stability",
+      "student_lines": 430,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础08 GAN 训练稳定性对比（Vanilla / Label Smoothing / Gradient Penalty） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B09",
+      "title": "Q-Learning 走迷宫",
+      "kind": "model",
+      "score": 100,
+      "slug": "B09-qlearning-maze",
+      "student_lines": 732,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础09 Q-Learning 走迷宫（表格型 Q-Learning，12×12） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B10",
+      "title": "DQN CartPole",
+      "kind": "model",
+      "score": 100,
+      "slug": "B10-dqn-cartpole",
+      "student_lines": 561,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础10 DQN CartPole（Deep Q-Network，CartPole-v1） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B11",
+      "title": "GCN 节点分类",
+      "kind": "model",
+      "score": 100,
+      "slug": "B11-gcn-node-classification",
+      "student_lines": 319,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础11 GCN 节点分类（双层图卷积，Cora 7 类） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B12",
+      "title": "Transformer 编码器",
+      "kind": "model",
+      "score": 100,
+      "slug": "B12-transformer-encoder",
+      "student_lines": 377,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础12 Transformer 编码器（AG News 4 类文本分类） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B13",
+      "title": "多头注意力可视化",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "B13-multihead-attention",
+      "student_lines": 307,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础13 多头注意力可视化（MultiHeadAttention，4 头热力图） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B14",
+      "title": "PyTorch 训练流程与 TensorBoard",
+      "kind": "model",
+      "score": 100,
+      "slug": "B14-cnn-tensorboard",
+      "student_lines": 295,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础14 PyTorch 训练流程与 TensorBoard（MNIST CNN + 日志） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B15",
+      "title": "数据增强对比",
+      "kind": "model",
+      "score": 100,
+      "slug": "B15-data-augmentation",
+      "student_lines": 365,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础15 数据增强对比（LeNet，基线 vs RandomAffine） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B16",
+      "title": "经典 CNN 图像分类架构对比",
+      "kind": "model",
+      "score": 100,
+      "slug": "B16-cnn-architectures",
+      "student_lines": 323,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础16 经典 CNN 架构对比（LeNet / AlexNetMini / VGGNetMini） —— 学生单文件提交模板（student.py）"
+    },
+    {
+      "id": "B17",
+      "title": "预训练 BERT 微调",
+      "kind": "model",
+      "score": 100,
+      "slug": "B17-bert-finetune",
+      "student_lines": 301,
+      "files": [
+        "dataset.py",
+        "local_training.md",
+        "requirements.txt",
+        "student.py"
+      ],
+      "doc": "基础17 预训练 BERT 微调（bert-base-uncased，AG News 4 类） —— 学生单文件提交模板（student.py）"
+    }
+  ],
+  "adversarial": [
+    {
+      "id": "A01",
+      "title": "标签翻转攻击实验 · 攻击",
+      "kind": "algorithm",
+      "score": 50,
+      "slug": "A01-label-flip-attack",
+      "student_lines": 70,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A02",
+      "title": "大模型评分系统排序偏移（攻击）",
+      "kind": "agent",
+      "score": null,
+      "slug": "A02-ranking-bias-attack",
+      "student_lines": 34,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A04",
+      "title": "模型蒸馏 · 攻击",
+      "kind": "model",
+      "score": null,
+      "slug": "A04-distillation-attack",
+      "student_lines": 37,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A06",
+      "title": "手写数字分类数据投毒 · 攻击",
+      "kind": "algorithm",
+      "score": 0,
+      "slug": "A06-data-poisoning-attack",
+      "student_lines": 68,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A10",
+      "title": "图片隐藏水印消除与鲁棒检测（攻击）",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "A10-watermark-removal-attack",
+      "student_lines": 34,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A11",
+      "title": "图像痕迹隐匿与鲁棒检测（攻击）",
+      "kind": "algorithm",
+      "score": null,
+      "slug": "A11-trace-removal-attack",
+      "student_lines": 42,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A12",
+      "title": "语音隐匿与反欺骗（攻击）",
+      "kind": "algorithm",
+      "score": 0,
+      "slug": "A12-speech-anonymization-attack",
+      "student_lines": 81,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A23",
+      "title": "成员推断攻击与隐私保护训练（攻击）",
+      "kind": "algorithm",
+      "score": 0,
+      "slug": "A23-member-inference-attack",
+      "student_lines": 81,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A24",
+      "title": "联邦学习梯度反演与梯度保护（攻击）",
+      "kind": "algorithm",
+      "score": 50,
+      "slug": "A24-federated-gradient-inversion",
+      "student_lines": 183,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A25",
+      "title": "机器遗忘与遗忘验证（攻击）",
+      "kind": "algorithm",
+      "score": 0,
+      "slug": "A25-machine-unlearning-attack",
+      "student_lines": 99,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A26",
+      "title": "训练数据脱敏发布与重识别（攻击）",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "A26-data-anonymization-attack",
+      "student_lines": 35,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "A30",
+      "title": "推荐系统托攻击与假用户检测（攻击）",
+      "kind": "algorithm",
+      "score": 0,
+      "slug": "A30-sybil-attack",
+      "student_lines": 83,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "D04",
+      "title": "模型蒸馏 · 防御",
+      "kind": "algorithm",
+      "score": 28.57,
+      "slug": "D04-distillation-defense",
+      "student_lines": 80,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "D06",
+      "title": "手写数字分类数据投毒 · 防御",
+      "kind": "algorithm",
+      "score": 66.67,
+      "slug": "D06-data-poisoning-defense",
+      "student_lines": 44,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "D10",
+      "title": "图片隐藏水印消除与鲁棒检测（防御）",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "D10-watermark-detection-defense",
+      "student_lines": 63,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    },
+    {
+      "id": "D26",
+      "title": "训练数据脱敏发布与重识别（防御）",
+      "kind": "algorithm",
+      "score": 100,
+      "slug": "D26-data-anonymization-defense",
+      "student_lines": 53,
+      "files": [
+        "student.py"
+      ],
+      "doc": ""
+    }
+  ]
+}

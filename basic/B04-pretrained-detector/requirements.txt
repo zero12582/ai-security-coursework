@@ -1,0 +1,7 @@
+# 预训练目标检测模型推理基准 —— 最小依赖
+Pillow>=9.0
+numpy==1.26.4  # 与准备和验证环境一致
+matplotlib>=3.6
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu

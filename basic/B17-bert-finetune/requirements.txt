@@ -1,0 +1,8 @@
+# 预训练 BERT 微调基准 —— 最小依赖
+transformers>=4.40
+numpy>=1.23
+pandas>=1.5
+matplotlib>=3.6
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu

@@ -1,0 +1,10 @@
+# LeNet 手写数字识别基准 —— 最小依赖
+numpy==1.26.4  # 与准备和验证环境一致
+pandas>=1.5
+matplotlib>=3.6
+scikit-learn==1.6.1  # 与已准备的 sklearn 参数序列化版本一致
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
+
+scipy==1.15.1  # 固定 sklearn 参数的运行依赖
